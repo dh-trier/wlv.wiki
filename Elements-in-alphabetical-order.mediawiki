@@ -8,5 +8,5 @@ This page lists all elements in alphabetical order
 * [[location]] 
 * [[part]] 
 * [[wineMillesime]] 
-* [[wineOrigin]
+* [[wineOrigin]]
 
