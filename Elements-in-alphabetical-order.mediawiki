@@ -1,4 +1,8 @@
 This page lists all elements in alphabetical order
 
-* [[agent|agent]]
+* [[agent]]
+* [[label]]
+* [[location]]
+* [[part]]
 * [[wineMillesime]]
+* [[wineOrigin]
