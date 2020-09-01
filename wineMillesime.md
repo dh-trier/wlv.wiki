@@ -6,11 +6,13 @@ Element
 
 The year of production or bottling of the wine, as mentioned on the wine label.
 
-## Relations 
+## Contained by
 
-Contained by element [[textual]] (optional). 
+* [[textual]] (optional)
 
-Contains no further elements. 
+## Contains
+
+No further elements. 
 
 ## Attributes
 
