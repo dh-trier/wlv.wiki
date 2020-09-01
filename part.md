@@ -8,8 +8,8 @@ Any separate, physical part of the overall labeling pertaining to one bottle. Fo
 
 ## Relations 
 
-* Contained by element [[label]]. 
-* Contains elements [[physical]], [[visual]], [[textual]]. 
+* Contained by: [[label]]. 
+* Contains: [[physical]], [[visual]], [[textual]]. 
 
 ## Attributes
 
