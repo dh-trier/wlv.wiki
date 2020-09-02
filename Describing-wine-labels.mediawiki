@@ -1,15 +1,15 @@
-== [[Starting a WLV file|wlv]] == 
+== [[wlv|Starting a WLV file]] == 
 
-== [[Metadata at the collection level|metadata]] == 
+== [[metadata|Metadata at the collection level]] == 
 
-== [[The labels contained in the collection|labels]] == 
+== [[labels|The labels contained in the collection]] == 
 
-== [[The parts of a label|parts]] == 
+== [[parts|The parts of a label]] == 
 
-=== [[Physical aspects|physical]] ===
+=== [[physical|Physical aspects]] ===
 
-=== [[Visual aspects|visual]] ===
+=== [[visual|Visual aspects]] ===
 
-=== [[Textual aspects|textual]] ===
+=== [[textual|Textual aspects]] ===
 
-== [[The provenance of a label|provenance]] ==  
+== [[provenance|The provenance of a label]] ==  
