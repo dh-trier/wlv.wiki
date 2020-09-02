@@ -4,10 +4,14 @@ Element.
 
 ## Definition 
 
-## Relations
+## Contained by
 
-* Contained by: element [[part]].  
-* Contains: elements [[agent]], [[wineMillesime]]. 
+* [[part]] (mandatory)  
+
+## Contains
+
+* [[agent]] (optional)
+* [[wineMillesime]] (optional)
 
 ## Attributes 
 
