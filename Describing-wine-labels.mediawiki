@@ -1,10 +1,10 @@
-== [[Starting a WLV file|wlv]]
+== [[Starting a WLV file|wlv]] == 
 
 == [[Metadata at the collection level|metadata]] == 
 
 == [[The labels contained in the collection|labels]] == 
 
-== [[The parts of a label|visual]] == 
+== [[The parts of a label|parts]] == 
 
 === [[Physical aspects|physical]] ===
 
