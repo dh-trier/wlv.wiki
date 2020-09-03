@@ -14,3 +14,8 @@ None.
 
 * [[metadata]]
 * [[labels]]
+
+## Attributes 
+
+* [[id]]
+* [[url]]
