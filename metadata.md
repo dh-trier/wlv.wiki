@@ -19,7 +19,7 @@ Collection-level metadata.
 * [[location]] (mandatory)
 * [[date]] (mandatory)
 * [[licence]] (mandatory)
-* [[curators]](optional)
+* [[curators]] (optional)
 * [[description]] (optional)
 
 ## Attributes
