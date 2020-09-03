@@ -6,6 +6,8 @@ Element.
 
 Any textual content discernible on the label part. 
 
+Probably the most developed aspect of the wine label vocabulary.
+
 ## Contained by
 
 * [[part]] (mandatory)  
@@ -15,40 +17,40 @@ Any textual content discernible on the label part.
 * [[agent]] (optional)
 * [[wineMillesime]] (optional)
 
-'''Factual description'''
+**Factual description**
 
-* wineMillesime
-* wineOrigin
-* wineGrapes
-* wineTaste
-* wineAging
-* wineOther
+* [[wineMillesime]]
+* [[wineOrigin]]
+* [[wineGrapes]]
+* [[wineTaste]]
+* [[wineAging]]
+* [[wineOther]]
 
-'''Indicators of the wine quality'''
+**Indicators of the wine quality**
 
-* qualityGrapes
-* qualityLevel
-* qualityAward
-* qualityLabel
-* qualityProduction
-* qualityHistorical
+* [[qualityGrapes]]
+* [[qualityLevel]]
+* [[qualityAward]]
+* [[qualityLabel]]
+* [[qualityProduction]]
+* [[qualityHistorical]]
 
-'''Agents and locations'''
+**Agents and locations**
 
-* location
-* agent
+* [[location]]
+* [[agent]]
 
-'''Numerical indications'''
+**Numerical indications**
 
-* alcohol
-* volume
-* controlNumber
-* barrelNumber
-* labelNumber
+* [[alcohol]]
+* [[volume]]
+* [[controlNumber]]
+* [[barrelNumber]]
+* [[labelNumber]]
 
-'''Other text'''
+**Other text**
 
-* otherText
+* [[otherText]]
 
 ## Attributes 
 
