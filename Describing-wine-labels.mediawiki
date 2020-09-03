@@ -22,15 +22,15 @@ Label parts are numbered using the [[partNumber]] attribute and classified using
 
 In addition, and optionally, each label (as a whole) can have an optional description of its [[provenance]]. 
 
-=== Physical aspects ===
+==== Physical aspects ====
 
 The physical aspects of the label are encoded as part of the element [[physical]]. They concern the [[shape]], size ([[sizeV]] and [[sizeH]]) and [[material]] of the label as well as the [[printingTechnique]] used. 
 
-=== Visual aspects ===
+==== Visual aspects ====
 
 The visual aspects of the label concern any kind of visual representation, whether ornamental, symbolic or realistic. These visual elements are encoded in the element [[visual]] using the elements [[frame]], [[background]] and [[figure]]. 
 
-=== Textual aspects ===
+==== Textual aspects ====
 
 The textual aspects of the label concern any kind of written information that can be discerned, including text embedded within visual areas of the label. The top-level element for this domain is called [[textual]]. 
 
