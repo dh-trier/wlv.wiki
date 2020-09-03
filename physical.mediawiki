@@ -9,7 +9,8 @@ The physical aspects of the label.
 == Contains == 
 
 * [[shape]]
-* [[size]]
+* [[sizeV]]
+* [[sizeH]]
 * [[material]]
 * [[printingTechnique]]
 
