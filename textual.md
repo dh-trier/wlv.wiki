@@ -14,31 +14,28 @@ Probably the most developed aspect of the wine label vocabulary.
 
 ## Contains
 
-* [[agent]] (optional)
-* [[wineMillesime]] (optional)
-
 **Factual description**
 
-* [[wineMillesime]]
-* [[wineOrigin]]
-* [[wineGrapes]]
-* [[wineTaste]]
-* [[wineAging]]
-* [[wineOther]]
+* [[wineMillesime]] (optional)
+* [[wineOrigin]] (optional)
+* [[wineGrapes]] (optional)
+* [[wineTaste]] (optional)
+* [[wineAging]] (optional)
+* [[wineOther]] (optional)
 
 **Indicators of the wine quality**
 
-* [[qualityGrapes]]
-* [[qualityLevel]]
-* [[qualityAward]]
-* [[qualityLabel]]
-* [[qualityProduction]]
-* [[qualityHistorical]]
+* [[qualityGrapes]] (optional)
+* [[qualityLevel]] (optional)
+* [[qualityAward]] (optional)
+* [[qualityLabel]] (optional)
+* [[qualityProduction]] (optional)
+* [[qualityHistorical]] (optional)
 
 **Agents and locations**
 
-* [[location]]
-* [[agent]]
+* [[location]] (optional)
+* [[agent]] (optional)
 
 **Numerical indications**
 
