@@ -44,4 +44,6 @@ Any other text found on a label can be encoded using the element [[otherText]]. 
 
 In addition, there is a number of attributes that can be used on any of the elements in the textual domain, used to describe the script used for a given piece of information. This concerns aspects like [[fontSize]], [[fontType]] and [[fontStyle]] as well as [[fontColor]] and the treatment of [[fontInitials]]. 
 
-=== [[provenance|The provenance of a label]] ===
+=== The provenance of a label ===
+
+The provenance of a label describes several aspects concerning the provenance of a label, that is its history as a collection item. This includes the estimated date of a label, when the indication of a [[wineMillesime]] is not present, using the [[dating]] element. Also, the collection, collector, wine maker or printer where the label was obtained can be noted using the [[source]] element. The identifier of the scan that is the origin of the digital version of the label can also be included in the [[scan]] element. Finally, the state of conservation can be noted using the [[conservation]] element. 
