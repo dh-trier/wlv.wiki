@@ -4,7 +4,7 @@ Element
 
 ## Description
 
-The amount of alcohol contained in the wine, usually expressed as a percentage. 
+The amount of alcohol contained in the wine, as written on the label. 
 
 ## Contained by
 
