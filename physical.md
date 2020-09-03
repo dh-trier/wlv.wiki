@@ -12,12 +12,12 @@ The physical aspects of the label.
 
 ## Contains
 
+None.
+
+## Attributes
+
 * [[shape]]
 * [[sizeV]]
 * [[sizeH]]
 * [[material]]
 * [[printingTechnique]]
-
-## Attributes 
-
-None.
