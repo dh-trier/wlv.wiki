@@ -37,6 +37,7 @@ This page lists all elements in alphabetical order
 * [[scan]]
 * [[source]]
 * [[title]]
+* [[textual]]
 * [[visual]]
 * [[volume]]
 * [[wineAging]]
