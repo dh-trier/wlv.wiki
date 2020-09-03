@@ -15,6 +15,41 @@ Any textual content discernible on the label part.
 * [[agent]] (optional)
 * [[wineMillesime]] (optional)
 
+'''Factual description'''
+
+* wineMillesime
+* wineOrigin
+* wineGrapes
+* wineTaste
+* wineAging
+* wineOther
+
+'''Indicators of the wine quality'''
+
+* qualityGrapes
+* qualityLevel
+* qualityAward
+* qualityLabel
+* qualityProduction
+* qualityHistorical
+
+'''Agents and locations'''
+
+* location
+* agent
+
+'''Numerical indications'''
+
+* alcohol
+* volume
+* controlNumber
+* barrelNumber
+* labelNumber
+
+'''Other text'''
+
+* otherText
+
 ## Attributes 
 
 None. 
