@@ -22,7 +22,7 @@ In addition, and optionally, each label (as a whole) can have an optional descri
 
 === Physical aspects ===
 
-The physical aspects of the label are encoded as part of the element [[physical]]. They concern the [[shape]], [[size]] and [[material]] of the label as well as the [[printingTechnique]] used. 
+The physical aspects of the label are encoded as part of the element [[physical]]. They concern the [[shape]], size ([[sizeV]] and [[sizeH]]) and [[material]] of the label as well as the [[printingTechnique]] used. 
 
 === Visual aspects ===
 
