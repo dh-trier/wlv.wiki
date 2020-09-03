@@ -20,27 +20,27 @@ Label parts are numbered using the [[partNumber]] attribute and classified using
 
 In addition, and optionally, each label (as a whole) can have an optional description of its [[provenance]]. 
 
-=== [[physical|Physical aspects]] ===
+=== Physical aspects ===
 
-The physical aspects of the label concern the [[shape]], [[size]] and [[material]] of the label as well as the [[printingTechnique]] used. 
+The physical aspects of the label are encoded as part of the element [[physical]]. They concern the [[shape]], [[size]] and [[material]] of the label as well as the [[printingTechnique]] used. 
 
-=== [[visual|Visual aspects]] ===
+=== Visual aspects ===
 
-The visual aspects of the label concern any kind of visual representation, whether ornamental, symbolic or realistic. These visual elements are encoded using the elements [[frame]], [[background]] and [[figure]]. 
+The visual aspects of the label concern any kind of visual representation, whether ornamental, symbolic or realistic. These visual elements are encoded in the element [[visual]] using the elements [[frame]], [[background]] and [[figure]]. 
 
 === Textual aspects ===
 
 The textual aspects of the label concern any kind of written information that can be discerned, including text embedded within visual areas of the label. The top-level element for this domain is called [[textual]]. 
 
-A first main area of the textual domain are a set of elements pertaining to the factual description of the wine. This includes elements like [[wineMillesime]] and [[wineOrigin]]). 
+A first main area of the textual domain are a set of elements pertaining to the factual description of the wine. This includes elements like [[wineMillesime]], [[wineOrigin]], [[wineGrapes]], [[wineTaste]], [[wineAging]] and [[wineOther]]. 
 
-A second major area concerns various indicators of the wine quality. This includes elemnets such as [[qualityGrapes]], [[qualityLevel]] and [[qualityAwards]]. 
+A second major area concerns various indicators of the wine quality. This includes elemnets such as [[qualityGrapes]], [[qualityLevel]], [[qualityAward]], [[qualityLabel]], [[qualityProduction]] and [[qualityHistorical]].  
 
-A third major area of the textual domain pertains to the various kinds of agents and locations involved. This includes the [[location]] and [[agent]] elements. 
+A third major area of the textual domain pertains to the various kinds of agents and locations involved. This involves the [[location]] and [[agent]] elements. 
 
 A fourth major area of the textual domain pertains to any numerical indications included on the label, such as the [[alcohol]] level the [[volume]] of the bottle, any official [[controlNumber]] or [[barrelNumber]] as well as any [[labelNumber]].  
 
-Any other text found on a label can be encoded using the element [[otherText]]. 
+Any other text found on a label can be encoded using the element [[otherText]]. In particular, any text discernible in the figures included on the label will be encoded here, with a reference back to the respective figure. 
 
 In addition, there is a number of attributes that can be used on any of the elements in the textual domain, used to describe the script used for a given piece of information. This concerns aspects like [[fontSize]], [[fontType]] and [[fontStyle]] as well as [[fontColor]] and the treatment of [[fontInitials]]. 
 
