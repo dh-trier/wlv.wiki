@@ -2,4 +2,9 @@ This page lists all attributes in alphabetical order.
 
 * [[fontSize]]
 * [[fontType]]
+* [[material]]
+* [[printingTechnique]]
+* [[shape]]
+* [[sizeV]]
+* [[sizeH]]
 * [[wineMillesimeNorm]]
