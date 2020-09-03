@@ -1,25 +1,47 @@
-== [[wlv|Starting a WLV file]] == 
+== Starting a WLV file == 
 
-== [[metadata|Metadata at the collection level]] == 
+The root element of a XML-WLV file is called [[wlv]]. It contains the two main sections of a WLV file: the collection-level [[metadata]] as well as the [[labels]]. The [[wlv]] element has two attributes: [[id]] and [[url]].   
+
+== Metadata at the collection level == 
+
+The metadata at the collection level describes the collection as a whole. Here, the following things can be specified: the [[title]] of the collection, the [[owner]] of the (physical) collection, the [[editor]] of the digital description of the collection, the [[institution]] at which the digital description is being edited and the [[city]] where that institution is located. In addition, the [[date]] of publication of the collection, the [[licence]] under which the digital description of the collection is published, the [[curators]] involved in creating the digital description of the collection as well as a general [[description]] of aspects of the collection like its contents, size or collection strategy can be included.
 
 == The labels contained in the collection == 
 
-A wine label collection typically contains more than one wine label. All individual labels are contained in the [[labels]] element. 
+A wine label collection typically contains more than one wine label. Each individual [[label]] is contained in the [[labels]] element. 
 
-== The parts of a label == 
+=== The parts of a label === 
 
 Any individual labeling pertaining to one bottle can have more than one part. In other words, all text-bearing objects found on a given bottle are considered to collectively make up the labeling of the bottle. Each of these text-bearing objects is considered to be a [[part]].
 
-Typical examples are labeling that consists of a front and back label, or of a front label and a top banderole. Older labeling usually consisted of only one label, here called part. Label parts are numbered using the [[partNumber]] attribute and classified using the [[partType]] attribute.  
+Typical examples are labeling that consists of a front and back label, or of a front label and a top banderole. Older labeling usually consisted of only one part. 
+
+Label parts are numbered using the [[partNumber]] attribute and classified using the [[partType]] attribute. Each [[part]] has three elements to describe it: [[phyiscal]], [[visual]] and [[textual]]. 
+
+In addition, and optionally, each label (as a whole) can have an optional description of its [[provenance]]. 
 
 === [[physical|Physical aspects]] ===
 
+The physical aspects of the label concern the [[shape]], [[size]] and [[material]] of the label as well as the [[printingTechnique]] used. 
+
 === [[visual|Visual aspects]] ===
+
+The visual aspects of the label concern any kind of visual representation, whether ornamental, symbolic or realistic. These visual elements are encoded using the elements [[frame]], [[background]] and [[figure]]. 
 
 === Textual aspects ===
 
 The textual aspects of the label concern any kind of written information that can be discerned, including text embedded within visual areas of the label. The top-level element for this domain is called [[textual]]. 
 
-The main areas of the textual domain are a set of elements pertaining to the description of the wine (like [[wineMillesime]] and [[wineOrigin]]), elements pertaining to the various kinds of locations involved (notably using the [[location]] element) and elements pertaining to the various kinds of actors mentioned (notably using the [[agent]] element). 
+A first main area of the textual domain are a set of elements pertaining to the factual description of the wine. This includes elements like [[wineMillesime]] and [[wineOrigin]]). 
 
-== [[provenance|The provenance of a label]] ==  
+A second major area concerns various indicators of the wine quality. This includes elemnets such as [[qualityGrapes]], [[qualityLevel]] and [[qualityAwards]]. 
+
+A third major area of the textual domain pertains to the various kinds of agents and locations involved. This includes the [[location]] and [[agent]] elements. 
+
+A fourth major area of the textual domain pertains to any numerical indications included on the label, such as the [[alcohol]] level the [[volume]] of the bottle, any official [[controlNumber]] or [[barrelNumber]] as well as any [[labelNumber]].  
+
+Any other text found on a label can be encoded using the element [[otherText]]. 
+
+In addition, there is a number of attributes that can be used on any of the elements in the textual domain, used to describe the script used for a given piece of information. This concerns aspects like [[fontSize]], [[fontType]] and [[fontStyle]] as well as [[fontColor]] and the treatment of [[fontInitials]]. 
+
+=== [[provenance|The provenance of a label]] ===
