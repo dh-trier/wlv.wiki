@@ -1,8 +1,11 @@
 This page lists all elements in alphabetical order
 
 * [[agent]]
+* [[background]]
 * [[collection]]
 * [[curator]]
+* [[figure]]
+* [[frame]]
 * [[label]] 
 * [[labels]] 
 * [[location]] 
