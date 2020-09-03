@@ -1,12 +1,16 @@
-== Definition == 
+## Type
+
+Element. 
+
+## Definition
 
 The physical aspects of the label. 
 
-== Contained by == 
+## Contained by
 
 * [[part]]
 
-== Contains == 
+## Contains
 
 * [[shape]]
 * [[sizeV]]
@@ -14,6 +18,6 @@ The physical aspects of the label.
 * [[material]]
 * [[printingTechnique]]
 
-== Attributes == 
+## Attributes 
 
 None.
