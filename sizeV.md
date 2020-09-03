@@ -6,6 +6,10 @@ Attribute
 
 The vertical extension of the label, expressed in millimeters. 
 
+## Contained by
+
+* [[physical]]
+
 ## Data type
 
 Integer. 
