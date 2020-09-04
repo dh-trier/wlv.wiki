@@ -14,11 +14,11 @@ A wine label collection typically contains more than one wine label. Each indivi
 
 === The parts of a label === 
 
-Any individual labeling pertaining to one bottle can have more than one part. In other words, all text-bearing objects found on a given bottle are considered to collectively make up the labeling of the bottle. Each of these text-bearing objects is considered to be a [[labelPart]].
+Any individual set of labels pertaining to one bottle can have more than one part. In other words, all text-bearing objects found on a given bottle are considered to collectively make up the labeling of the bottle. Each of these text-bearing objects is considered to be a [[labelPart]].
 
 Typical examples are labeling that consists of a front and back label, or of a front label and a top banderole. Older labeling usually consisted of only one part. 
 
-Label parts are numbered using the [[partNumber]] attribute and classified using the [[partType]] attribute. Each [[part]] has three elements to describe it: [[physical]], [[visual]] and [[textual]]. 
+Label parts are numbered using the [[partNumber]] attribute and classified using the [[partType]] attribute. Each [[labelPart]] has three elements to describe it: [[physical]], [[visual]] and [[textual]]. 
 
 In addition, and optionally, each label (as a whole) can have an optional description of its [[provenance]]. 
 
