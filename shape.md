@@ -4,7 +4,7 @@ Attribute
 
 ## Description 
 
-The kind of geometrical shape the label corresponds to. 
+The kind of geometrical shape the label corresponds to. The most common shape is probably rectangular, but labels of many other shapes exist. 
 
 ## Contained by
 
@@ -23,4 +23,4 @@ String.
 * "diamond" 
 * "trapezoid" 
 * "octogon" 
-* "other"
+* "other" -- for any other shape, including free-form shapes.
