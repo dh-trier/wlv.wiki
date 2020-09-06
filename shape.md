@@ -4,7 +4,7 @@ Attribute
 
 ## Description 
 
-The kind of geometrical shape the label corresponds to. The most common shape is probably rectangular, but labels of many other shapes exist. 
+The kind of geometrical shape the label corresponds to. The most common shape is probably rectangular, but labels of many other shapes exist. Only the values from the list below are valid.  
 
 ## Contained by
 
