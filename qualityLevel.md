@@ -16,4 +16,6 @@ Not to be confused with terms specidically describing the quality of the grapes 
 
 ## Attributes
 
-* [[qualityLevelNorm]]
+* [[qualityLevelNorm]] (mandatory)
+* [[ref]] (optional)
+* [[wdw]] (optional)
