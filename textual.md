@@ -21,6 +21,7 @@ Probably the most developed aspect of the wine label vocabulary.
 * [[wineGrapes]] (optional)
 * [[wineTaste]] (optional)
 * [[wineAging]] (optional)
+* [[wineColor]] (optional) 
 * [[wineOther]] (optional)
 
 **Indicators of the wine quality**
