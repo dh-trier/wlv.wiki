@@ -34,7 +34,7 @@ The visual aspects of the label concern any kind of visual representation, wheth
 
 The textual aspects of the label concern any kind of written information that can be discerned, including text embedded within visual areas of the label. The top-level element for this domain is called [[textual]]. 
 
-A first main area of the textual domain are a set of elements pertaining to the factual description of the wine. This includes elements like [[wineMillesime]], [[wineOrigin]], [[wineGrapes]], [[wineTaste]], [[wineAging]] and [[wineOther]]. 
+A first main area of the textual domain are a set of elements pertaining to the factual description of the wine. This includes elements like [[wineMillesime]], [[wineOrigin]], [[wineGrapes]], [[wineColor]], [[wineTaste]], [[wineAging]] and [[wineOther]]. 
 
 A second major area concerns various indicators of the wine quality. This includes elemnets such as [[qualityGrapes]], [[qualityLevel]], [[qualityAward]], [[qualityLabel]], [[qualityProduction]] and [[qualityHistorical]].  
 
