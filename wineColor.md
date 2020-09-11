@@ -12,7 +12,7 @@ Terms describing the color or similar characteristics of the wine.
 
 ## Contains
 
-* [[wineColorType]]
+None. 
 
 ## Attributes 
 
