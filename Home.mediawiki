@@ -1,5 +1,6 @@
 == Table of contents ==
 
+* [[Describing collection]]
 * [[Describing wine labels]]
 * [[Elements in alphabetical order]]
 * [[Attributes in alphabetical order]]
