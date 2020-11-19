@@ -1,0 +1,1 @@
+The url can be either [[https://creativecommons.org/licenses/by/4.0/]] or [[https://github.com/dh-trier/wlv]]. 
