@@ -1,7 +1,6 @@
 == Starting a WLV file == 
 
 The root element of a XML-WLV file is called wlv. For the wine-label, it contains the two main sections: the collection-level metadata as well as the labels. The wlv element has two attributes: [[ref]] and [[url]].
-. 
 
 == Metadata at the collection level == 
 
