@@ -8,7 +8,7 @@ The metadata at the label level describes the label and of what collection it is
 
 == The labels contained in the collection == 
 
-A wine label collection typically contains more than one wine label. Each individual [[label]] is contained in the [[labels]] element. 
+Each label file includes online one wine label, although a collection contains more than one wine label. The labels (and their files) are hence always connected to their concerning collection
 
 === The parts of a label === 
 
