@@ -6,7 +6,7 @@ The root element of a XML-WLV file is called wlv. For the wine-label, it contain
 
 The metadata at the label level describes the label and of what collection it is a part, using the [[metadata]] element. Here, the following things can be specified: the [[collectionID]] that indicates the label's collection, the [[curator]] of the label description, as well as the [[curationDate]] (of when the label was described). It is also possible to add an [[url]], the [[license]] under which the digital description of the collection is published, [[collectionContexts]] or [[comments]].
 
-== The labels contained in the collection == 
+== The labels == 
 
 Each label file includes online one wine label, although a collection contains more than one wine label. The labels (and their files) are hence always connected to their concerning collection
 
