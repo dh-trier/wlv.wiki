@@ -4,4 +4,4 @@ Attribute
 
 ## Description
 
-The collectionID helps to identify the collection that includes the described label.
+A unique identifier for a collection. The collectionID helps to identify the collection that includes a described label.
