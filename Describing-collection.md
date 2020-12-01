@@ -11,8 +11,6 @@ To specify the collection, one can also add an [[address]] and a [[date]] for wh
 It is also important to mark the [[license]]. Other elements are the [[curator]] (s) who are responsible for describing the collection as a file. 
 Finally, the [[description]] element provides the possibility to add a textual description of the wine label collection.
 
----
-
 # The labels
 
 To the collection, we also want to add the labels that are included. 
