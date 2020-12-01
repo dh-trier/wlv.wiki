@@ -1,6 +1,8 @@
 == Starting a WLV file == 
 
-The root element of a XML-WLV file is called wlv. For the wine-label, it contains the two main sections: the collection-level metadata as well as the labels. The wlv element has two attributes: [[ref]] and [[url]].
+The root element of a XML-WLV file is called wlv. For the wine-label, it contains the two main sections: the collection-level metadata as well as the labels. The wlv element has two attributes: [[ref]] and [[URL]].
+
+---
 
 == Metadata at the collection level == 
 
@@ -49,3 +51,5 @@ In addition, there is a number of attributes that can be used on any of the elem
 The provenance of a label describes several aspects concerning the history of the label as a collection item, using the [[provenance]] element. This includes the estimated date of a label, when the indication of a [[wineMillesime]] is not present, using the [[dating]] element. 
 
 Also, the collection, collector, wine maker or printer where the label was obtained can be noted using the [[source]] element. The identifier of the scan that is the origin of the digital version of the label can also be included in the [[scan]] element. Finally, the state of conservation can be noted using the [[conservation]] element. 
+
+---
