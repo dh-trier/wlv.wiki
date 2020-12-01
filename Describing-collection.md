@@ -5,7 +5,9 @@ The root element of an XML-WLV file for collection is called wlv (see also for w
 # The collection metadata
 In the metadata, we want to give further information about the collection at hand. 
 We collect the data about the collection title in the element [[title]] (which itself is attributed with text). Another element forms the [[editor]] who is the person that created the file for the collection. Further elements are the [[owner]], [[institution]], [[address]] and a [[date]].
-
+To specify the collection, one can also add an [[address]] and a [[date]] for where the collection comes from and when it was collected.
+It is also important to mark the [[license]]. Other elements are the [[curator]](s) who are responsible for describing the collection as a file. 
+Finally, the [[description]] element provides the possibility to add a textual description of the wine label collection.
 
 
 # The labels
