@@ -4,21 +4,21 @@ The root element of a XML-WLV file is called wlv. For the wine-label, it contain
 
 ---
 
-== Metadata at the collection level == 
+== Metadata == 
 
-The metadata at the label level describes the label and of what collection it is a part, using the [[metadata]] element. Here, the following things can be specified: the [[collectionID]] that indicates the label's collection, the [[curator]] of the label description, as well as the [[curationDate]] (of when the label was described). It is also possible to add an [[url]], the [[license]] under which the digital description of the collection is published, [[collectionContexts]] or [[comments]].
+The metadata for a label describes the label and what collection it is a part of, using the [[metadata]] element. Here, the following things can be specified: the [[collectionID]] that indicates the identifier of the label's collection, the [[curator]] of the label description, as well as the [[curationDate]] (when the label was described). It is also possible to add an [[url]], the [[license]] under which the digital description of the collection is published, [[collectionContexts]] or further information as [[comments]].
 
 == The labels == 
 
-Each label file includes only one wine label, although a collection contains more than one wine label. The labels (and their files) are hence always connected to their concerning collection.
+Each label file includes only the information pertaining to one wine label, although a collection contains more than one wine label. The labels (and their files) are hence always connected to their concerning collection (via the metadata).
 
 === The parts of a label === 
 
 Any individual set of labels pertaining to one bottle can have more than one part. In other words, all text-bearing objects found on a given bottle are considered to collectively make up the labeling of the bottle. Each of these text-bearing objects is considered to be a [[labelPart]].
 
-Typical examples are labeling that consists of a front and back label, or of a front label and a top banderole. Older labeling usually consisted of only one part. 
+Typical examples are labeling that consists of a front and back label, or of a front label and a top banderole. Older labeling usually consisted of only one part. Label parts are numbered using the [[partNumber]] attribute and classified using the [[partType]] attribute. 
 
-Label parts are numbered using the [[partNumber]] attribute and classified using the [[partType]] attribute. Each [[labelPart]] has three elements to describe it: [[physical]], [[visual]] and [[textual]]. 
+Each [[labelPart]] has three elements to describe it: [[physical]], [[visual]] and [[textual]]. 
 
 In addition, and optionally, each label (as a whole) can have an optional description of its [[provenance]]. 
 
