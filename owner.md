@@ -1,11 +1,19 @@
-# Type
+## Type 
 
-Element
+Element. 
 
-# Description
+## Description
 
 Describes the owner of the collection.
 
-# Attributes
+## Contained by
 
-A text and possibly a reference [[ref]].
+* [[metadata]]
+
+## Contains
+
+* text
+
+## Attributes
+
+* [[ref]]
