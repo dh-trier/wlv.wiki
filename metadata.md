@@ -17,7 +17,6 @@ Collection-level metadata.
 * [[editor]] (mandatory)
 * [[institution]] (mandatory)
 * [[location]] (mandatory)
-* [[date]] (mandatory)
 * [[licence]] (mandatory)
 * [[curators]] (optional)
 * [[description]] (optional)
