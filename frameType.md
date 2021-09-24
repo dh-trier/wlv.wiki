@@ -4,16 +4,17 @@ Attribute
 
 ## Description
 
-xxx
+This indicates the type of frame, whether it goes along the border of the label (= outer) or has other textual or visual elements outside of it (= inner). 
 
 ## Contained by
 
-* [[xxx]]
+* [[frame]]
 
 ## Contains
 
 None. 
 
-## Values
+## Values 
 
-* "xxx"
+* "outer"
+* "inner" 
