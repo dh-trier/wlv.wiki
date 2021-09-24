@@ -4,11 +4,11 @@ Attribute
 
 ## Description
 
-xxx
+Provides information about the style of the frame, i.e., in which manner the frame is drawn.
 
 ## Contained by
 
-* [[xxx]]
+* [[frame]]
 
 ## Contains
 
@@ -16,4 +16,8 @@ None.
 
 ## Values
 
-* "xxx"
+* "lines"
+* "floral"
+* "pattern"
+* "band"
+* "other" 
