@@ -4,11 +4,11 @@ Attribute
 
 ## Description
 
-xxx
+Provides information about the main color of the frame. 
 
 ## Contained by
 
-* [[xxx]]
+* [[frame]]
 
 ## Contains
 
@@ -16,4 +16,9 @@ None.
 
 ## Values
 
-* "xxx"
+* "black"
+* "grey"
+* "gold"
+* "red"
+* "green"
+* text 
