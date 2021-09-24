@@ -4,12 +4,16 @@ Element
 
 ## Description ##
 
-Describes the background color of a wine label's text (name of the wine).
+Describes the background color of a wine label's main text area.
 
 ## Contained by ## 
 
 * [[visual]]
 
+## Values ## 
+
+* text 
+
 ## Attributes ##
 
-[[backgroundStyle]] 
+* [[backgroundStyle]] 
