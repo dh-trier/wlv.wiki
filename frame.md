@@ -4,11 +4,11 @@ Element.
 
 ## Description
 
-xxx
+This element contains information about the single line, multiple lines, or ornamental frame drawn around the surface of the label.
 
 ## Contained by
 
-* [[textual]]
+* [[visual]]
 
 ## Contains
 
@@ -16,4 +16,6 @@ None.
 
 ## Attributes
 
-* Attribute class: [[font]] (optional)
+* [[frameType]]
+* [[frameStyle]]
+* [[frameColor]]
