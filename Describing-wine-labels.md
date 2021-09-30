@@ -1,14 +1,14 @@
-== Preliminary information == 
+## Preliminary information
 
 The Wine Label Vocabulary (WLV) is formally defined in a Relax NG Schema, where all definitions of elements and attributes, with their rules of location and frequency of occurrence, their datatypes, their rules for acceptable values and similar information are documented. The following document only summarizes this information in order to provide an overview.  
 
-== Starting a WLV file == 
+## Starting a WLV file
 
 The root element of a XML-WLV file is called `wlv`. Each WLV file contains the description of one wine label, with two main sections: the metadata and the label. The `wlv` element only has one attribute: `@labelID`.
 
-== Metadata == 
+## Metadata
 
-The metadata for a label names the collection the label belongs to, provides information about the curation of the label description, and indicates the licence of the label description. Accordingly, the `metadata` element contains three mandatory elements: [[collection]], [[curation]] and [[licence]]: (1) `collection` has a sole attribute `@collectionID` that indicates the identifier of the label's collection. (2) The empty element [[curation]] has the attributes `@curationDate` (mandatory; year or date), `@curator` (mandatory; string) and `@curationUpdate` (optional; year or date). (3) The element [[licence]] has the attributes @licenceScope (mandatory, string), @licenceAbbr and @url (). Optionally, it is also possible to provide context using [[collectionContexts]] or add further information as [[comments]].
+The metadata for a label names the collection the label belongs to, provides information about the curation of the label description, and indicates the licence of the label description. Accordingly, the `metadata` element contains three mandatory elements: [collection](collection), [curation](curation) and [licence](curation): (1) `collection` has a sole attribute `@collectionID` that indicates the identifier of the label's collection. (2) The empty element [[curation]] has the attributes `@curationDate` (mandatory; year or date), `@curator` (mandatory; string) and `@curationUpdate` (optional; year or date). (3) The element [[licence]] has the attributes @licenceScope (mandatory, string), @licenceAbbr and @url (). Optionally, it is also possible to provide context using [[collectionContexts]] or add further information as [[comments]].
 
 == The labels == 
 
