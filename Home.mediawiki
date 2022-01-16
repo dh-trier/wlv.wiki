@@ -1,3 +1,5 @@
+NB! This wiki has been superseded by the schema documentation generated from the schema. See: https://github.com/dh-trier/wlv/blob/master/schemas/wlv-label-docs.md
+
 == Table of contents ==
 
 * [[Describing collection]]
